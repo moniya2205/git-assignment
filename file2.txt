@@ -1,3 +1,4 @@
 File 2 content
 Shared conflict line from first-feature
 Shared conflict line from second feature
+Conflict from first-feature
