@@ -1,1 +1,2 @@
 File 2 content
+Shared conflict line from first-feature
